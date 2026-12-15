@@ -1,0 +1,6 @@
+{
+  "name": "Apex Vision",
+  "description": "Offline-first personal goal manager, daily manifestation studio, vision boards, habits, and life reflection app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Apex Vision</string>
+    <string name="app_tagline">Visualize. Believe. Act. Achieve.</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_manifest">Manifest</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_progress">Progress</string>
+    <string name="action_quick_add">Quick Add</string>
+    <string name="action_search">Search</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Navigate back</string>
+    <string name="cd_vision_hero">Personal life vision mountain horizon</string>
+    <string name="cd_manifest_hero">Serene manifestation sanctuary backdrop</string>
+    <string name="cd_vision_inspiration">Architectural vision board inspiration</string>
+    <string name="cd_speak_affirmation">Read affirmation aloud</string>
+    <string name="cd_stop_audio">Stop audio playback</string>
+    <string name="manifestation_disclaimer">Manifestation, affirmations, and visualization are reflective mindset practices designed to complement consistent practical action.</string>
+    <string name="projection_disclaimer">Projections are mathematical estimates based on your recorded progress and remaining time.</string>
+    <string name="life_balance_disclaimer">Ratings are subjective personal reflections to help prioritize your focus.</string>
+</resources>

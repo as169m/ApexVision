@@ -1,0 +1,3445 @@
+# Apex Vision – Advanced Personal Goal Manager, Manifestation & Life Transformation App
+
+## 1. Role and project objective
+
+Act as a Principal Software Architect, Senior Native Android Developer, Kotlin Engineer, Jetpack Compose Specialist, Productivity Application Developer, Behavioral Design Specialist, Notification Systems Engineer, Data Visualization Specialist and Professional UI/UX Designer.
+
+Design and develop a complete, production-ready native Android application named **Apex Vision – Personal Goals & Manifestation**.
+
+Tagline:
+
+**Visualize. Believe. Act. Achieve.**
+
+Build a complete personal growth and life management application combining useful capabilities inspired by:
+
+- Notion
+- Todoist
+- Habitify
+- TickTick
+- Fabulous
+- I Am
+- Gratitude Journal
+- ThinkUp
+- Vision Board applications
+- Day One Journal
+- Personal OKR management systems
+- Daily productivity planners
+
+The application must help users:
+
+- Define their ideal future.
+- Set meaningful life goals.
+- Create yearly, quarterly, monthly, weekly and daily goals.
+- Break large goals into manageable milestones.
+- Convert goals into actionable daily tasks.
+- Track measurable progress.
+- Build positive habits.
+- Practice daily manifestation and visualization.
+- Create personalized affirmations.
+- Maintain a digital vision board.
+- Practice gratitude.
+- Review personal achievements.
+- Identify obstacles.
+- Improve consistency.
+- Stay focused on long-term ambitions.
+
+The core philosophy must be:
+
+    Vision
+      → Goals
+      → Milestones
+      → Action Plans
+      → Daily Actions
+      → Progress
+      → Reflection
+      → Improvement
+
+Manifestation and visualization should be presented as motivational and reflective practices that complement practical action, not as guarantees of wealth, health or future outcomes.
+
+The application must prioritize:
+
+- Offline-first functionality
+- Personal privacy
+- Beautiful and emotionally engaging UI
+- Practical goal achievement
+- Reliable reminders
+- Long-term progress tracking
+- Customization
+- Ease of use
+- No mandatory subscription
+- No advertisements
+- No mandatory cloud account
+
+Build a genuine native Android application.
+
+Do not generate a React website, PWA, WebView-based dashboard or simulated Android application.
+
+---
+
+## 2. Technology stack
+
+Use:
+
+- Kotlin
+- Native Android SDK
+- Jetpack Compose
+- Material Design 3
+- Clean Architecture
+- MVVM
+- Hilt dependency injection
+- Room SQLite
+- Jetpack DataStore
+- Kotlin Coroutines
+- Kotlin Flow
+- Kotlin Serialization
+- Navigation Compose
+- WorkManager
+- AlarmManager
+- Android Notification APIs
+- Jetpack Glance
+- Android TextToSpeech
+- Android Media3 where appropriate
+- Android Keystore
+- BiometricPrompt
+- Storage Access Framework
+- Android Photo Picker
+- Coil
+- Compose Canvas
+- Maintained charting library
+- Paging 3 where required
+- JUnit
+- MockK
+- Turbine
+- Compose UI Testing
+- Gradle Kotlin DSL
+- Gradle Version Catalog
+
+Platform requirements:
+
+- Minimum Android: Android 10, API 29
+- Compile SDK: Latest stable compatible SDK
+- Target SDK: Current stable distribution-compatible SDK
+- Development environment: Android Studio on Windows
+- Initial physical test device: OnePlus Nord CE 2
+- Proposed package name: space.apexvision.goals
+
+Validate dependency versions and compatibility before implementation.
+
+Do not invent dependency coordinates.
+
+The application must function without a backend.
+
+Optional synchronization may be added later.
+
+---
+
+## 3. Apex Core SDK integration
+
+Inspect existing Apex Core SDK components if available.
+
+Reuse compatible modules for:
+
+- Common utilities
+- Design system
+- Themes
+- Secure storage
+- Database infrastructure
+- Notifications
+- Scheduling
+- Backup
+- File management
+- Secure IPC
+- Application registry
+- Capability authorization
+- Logging
+- Diagnostics
+
+If Apex Core SDK is unavailable, implement compatible standalone adapters.
+
+The application must work independently of other Apex applications.
+
+Integrate optionally with:
+
+- Apex Planner
+- Apex Finance
+- Apex Business Studio
+- Apex AI Assistant
+- Apex Reader
+- Apex Automate
+- Apex Launcher
+- Apex Backup
+- Apex Connect
+
+Do not duplicate their complete functionality.
+
+Apex Vision should own personal ambitions, goal hierarchies, manifestation routines, vision boards and personal growth reviews.
+
+---
+
+## 4. Application architecture
+
+Create the following core components:
+
+- LifeVisionEngine
+- GoalManagementEngine
+- GoalHierarchyEngine
+- GoalProgressEngine
+- MilestoneEngine
+- ActionPlanningEngine
+- GoalReminderEngine
+- RecurrenceEngine
+- HabitTrackingEngine
+- ManifestationEngine
+- AffirmationEngine
+- VisionBoardEngine
+- VisualizationEngine
+- GratitudeEngine
+- JournalEngine
+- ReflectionEngine
+- PersonalAnalyticsEngine
+- GoalReviewEngine
+- AchievementEngine
+- FinancialGoalEngine
+- LifeBalanceEngine
+- NotificationEngine
+- WidgetEngine
+- BackupEngine
+
+Keep business logic independent of UI components.
+
+Every major engine must be independently testable.
+
+---
+
+## 5. First-launch onboarding
+
+Create an elegant interactive onboarding experience.
+
+Ask the user to optionally configure:
+
+- Preferred name
+- Personal vision
+- Current priorities
+- Important life categories
+- Short-term ambitions
+- Long-term ambitions
+- Financial goals
+- Career goals
+- Health goals
+- Personal development goals
+- Preferred morning routine
+- Preferred evening routine
+- Reminder times
+- Preferred manifestation methods
+- Motivational preferences
+- Theme
+
+Provide an option to skip every nonessential question.
+
+Create suggested initial goal categories based on selected priorities.
+
+Do not automatically create fictional achievements or financial records.
+
+---
+
+## 6. Main navigation
+
+Use bottom navigation:
+
+1. Today
+2. Goals
+3. Manifest
+4. Journal
+5. Progress
+
+Additional modules:
+
+- Life Vision
+- Vision Boards
+- Habits
+- Affirmations
+- Visualization Sessions
+- Financial Goals
+- Reading Goals
+- Goal Calendar
+- Bucket List
+- Life Balance
+- Achievements
+- Notifications
+- Templates
+- Settings
+- Backup and Restore
+
+Provide universal quick-add and search functionality.
+
+---
+
+## 7. Personal life categories
+
+Provide customizable life categories:
+
+- Financial Freedom
+- Career
+- Software Development
+- Business
+- Freelancing
+- Health
+- Fitness
+- Family
+- Relationships
+- Personal Development
+- Education
+- Reading
+- Skills
+- Mental Well-being
+- Spirituality
+- Travel
+- Dream Home
+- Dream Car
+- Lifestyle
+- Creativity
+- Community
+- Custom
+
+Every category should have:
+
+- Name
+- Icon
+- Color
+- Description
+- Priority
+- Personal vision statement
+- Associated goals
+
+Allow creating, editing, archiving and reordering categories.
+
+---
+
+# GOAL MANAGEMENT SYSTEM
+
+## 8. Multi-level goal hierarchy
+
+Implement a powerful hierarchical goal management system.
+
+Goal levels:
+
+- Lifetime vision
+- 10-year goals
+- 5-year goals
+- 3-year goals
+- Yearly goals
+- Half-yearly goals
+- Quarterly goals
+- Monthly goals
+- Weekly goals
+- Daily goals
+
+Allow flexible parent-child relationships.
+
+Example:
+
+    Lifetime vision:
+        Achieve financial independence
+
+    Yearly goal:
+        Build sustainable additional income
+
+    Quarterly goal:
+        Acquire recurring maintenance clients
+
+    Monthly goal:
+        Secure two new client contracts
+
+    Weekly goal:
+        Send five qualified business proposals
+
+    Daily action:
+        Contact one potential client
+
+Do not force every goal to contain every hierarchy level.
+
+Allow standalone goals.
+
+Prevent circular goal dependencies.
+
+---
+
+## 9. Goal creation wizard
+
+Create a professional goal creation wizard.
+
+Fields:
+
+- Goal title
+- Description
+- Life category
+- Goal type
+- Start date
+- Target date
+- Priority
+- Parent goal
+- Starting value
+- Target value
+- Measurement unit
+- Reason for achieving goal
+- Expected benefits
+- Potential obstacles
+- Action plan
+- Supporting habits
+- Motivation statement
+- Affirmation
+- Vision image
+- Reminder configuration
+- Review frequency
+
+Support SMART goal principles:
+
+- Specific
+- Measurable
+- Achievable
+- Relevant
+- Time-bound
+
+Offer optional guidance when goals lack measurable criteria.
+
+Do not prevent users from creating qualitative personal goals.
+
+---
+
+## 10. Goal measurement types
+
+Support:
+
+### Completion goal
+
+Example:
+
+Complete a personal portfolio website.
+
+### Numeric goal
+
+Example:
+
+Read 20 books.
+
+### Financial goal
+
+Example:
+
+Save ₹5,00,000.
+
+### Percentage goal
+
+Example:
+
+Complete 100 percent of a certification course.
+
+### Duration goal
+
+Example:
+
+Complete 300 learning hours.
+
+### Frequency goal
+
+Example:
+
+Exercise five days every week.
+
+### Habit-based goal
+
+Example:
+
+Read every morning for 30 minutes.
+
+### Reduction goal
+
+Example:
+
+Reduce unnecessary monthly expenses.
+
+### Milestone-based goal
+
+Example:
+
+Launch a software product.
+
+### Custom goal
+
+Allow user-defined measurement.
+
+Use appropriate progress calculations for each type.
+
+Do not apply a simple increasing percentage formula to every goal.
+
+---
+
+## 11. Goal status lifecycle
+
+Support:
+
+- Idea
+- Planned
+- Not Started
+- In Progress
+- On Track
+- At Risk
+- Behind Schedule
+- On Hold
+- Completed
+- Cancelled
+- Archived
+
+Maintain goal status history.
+
+Allow users to pause goals without losing progress.
+
+Do not automatically label users as unsuccessful because a deadline has passed.
+
+Offer review and rescheduling options.
+
+---
+
+## 12. Goal details workspace
+
+Each goal should contain tabs:
+
+- Overview
+- Progress
+- Milestones
+- Daily Actions
+- Habits
+- Manifestation
+- Vision Board
+- Journal
+- Obstacles
+- Reminders
+- History
+
+Display:
+
+- Goal title
+- Target value
+- Current value
+- Start date
+- Target date
+- Days remaining
+- Progress percentage
+- Priority
+- Personal reason
+- Next milestone
+- Next action
+- Associated habits
+- Recent progress updates
+
+Provide actions:
+
+- Update progress
+- Add milestone
+- Add daily action
+- Create affirmation
+- Add vision image
+- Add reflection
+- Reschedule
+- Pause
+- Mark completed
+
+---
+
+## 13. Yearly goal manager
+
+Create a dedicated annual planning workspace.
+
+Display:
+
+- Selected year
+- Yearly vision statement
+- Theme of the year
+- Word of the year
+- Top yearly priorities
+- Goals by category
+- Total progress
+- Quarterly milestones
+- Monthly breakdown
+- Yearly achievements
+
+Allow planning future years.
+
+Provide annual goal templates.
+
+Example annual goals:
+
+- Become debt-free.
+- Increase freelance revenue.
+- Launch a mobile application.
+- Learn a new programming language.
+- Complete a professional certification.
+- Read 24 books.
+- Build an emergency fund.
+- Improve physical fitness.
+- Travel to selected destinations.
+
+All examples must remain optional editable templates.
+
+---
+
+## 14. Quarterly goals
+
+Support Q1, Q2, Q3 and Q4 planning.
+
+Each quarter should contain:
+
+- Quarterly priorities
+- Selected yearly goals
+- Key milestones
+- Monthly targets
+- Progress review
+- Completed achievements
+- Lessons learned
+- Improvement plan
+
+Allow calendar-year quarters and configurable financial-year quarters.
+
+Carry forward unfinished goals only after review.
+
+---
+
+## 15. Monthly goals manager
+
+Create a dedicated monthly dashboard.
+
+Display:
+
+- Selected month
+- Monthly intention
+- Monthly affirmation
+- Top three priorities
+- Financial targets
+- Career targets
+- Personal development targets
+- Active habits
+- Monthly milestones
+- Goal progress
+
+Provide:
+
+- Create monthly goal
+- Link to annual goal
+- Create weekly breakdown
+- Create recurring daily actions
+- Review previous month
+- Plan next month
+- Copy selected previous-month goals
+
+Do not duplicate completed goals automatically.
+
+---
+
+## 16. Weekly planning
+
+Create weekly planning screens.
+
+Display:
+
+- Week date range
+- Weekly intention
+- Top three outcomes
+- Weekly goals
+- Important deadlines
+- Scheduled actions
+- Habits
+- Upcoming milestones
+
+Provide weekly review and planning sessions.
+
+Allow unfinished tasks to be:
+
+- Rescheduled
+- Carried forward
+- Delegated through compatible integrations
+- Cancelled
+- Converted into another goal
+
+---
+
+## 17. Daily goal manager
+
+Create a powerful daily execution dashboard.
+
+Display:
+
+- Today's date
+- Daily intention
+- Morning affirmation
+- Top three priorities
+- Daily goals
+- Linked long-term goals
+- Scheduled tasks
+- Habit checklist
+- Manifestation routine
+- Progress summary
+- Evening reflection
+
+Daily goal statuses:
+
+- Pending
+- In Progress
+- Completed
+- Skipped
+- Rescheduled
+
+Allow quick completion.
+
+Allow editing a daily goal without unintentionally modifying its recurring template.
+
+---
+
+## 18. Goal decomposition engine
+
+Allow converting large goals into actionable milestones.
+
+Example:
+
+    Goal:
+        Generate ₹10,00,000 annual additional revenue
+
+    Quarterly milestone:
+        Generate ₹2,50,000
+
+    Monthly target:
+        Approximately ₹83,333
+
+    Weekly actions:
+        Identify potential clients
+        Prepare proposals
+        Deliver existing projects
+        Follow up on outstanding invoices
+
+    Daily actions:
+        Complete one revenue-generating activity
+
+Provide automatic mathematical target breakdown.
+
+Allow manually adjusting the distribution for seasonality, available time and existing progress.
+
+Do not assume progress will always be linear.
+
+AI-generated action plans must be editable and reviewed.
+
+---
+
+## 19. Milestone management
+
+Each goal can have multiple milestones.
+
+Milestone fields:
+
+- Title
+- Description
+- Target date
+- Target value
+- Weight
+- Completion criteria
+- Associated tasks
+- Dependencies
+- Progress
+- Completion date
+- Celebration message
+
+Support:
+
+- Sequential milestones
+- Parallel milestones
+- Optional milestones
+- Weighted milestones
+- Required milestones
+
+Do not double-count progress from overlapping milestones.
+
+Allow manual and calculated goal progress modes.
+
+---
+
+## 20. Goal progress tracking
+
+Support progress updates using:
+
+- Manual numeric entry
+- Increment or decrement
+- Checklist completion
+- Milestone completion
+- Habit completion
+- Authorized external application data
+- Manual percentage entry
+
+Store every progress update.
+
+Include:
+
+- Previous value
+- New value
+- Date
+- Notes
+- Source
+- Associated action
+
+Allow correcting incorrect entries.
+
+Maintain an audit history.
+
+Display both current progress and progress over time.
+
+---
+
+## 21. Goal progress prediction
+
+Provide estimated progress projections.
+
+Calculate:
+
+- Expected progress by current date
+- Actual progress
+- Progress gap
+- Required remaining pace
+- Estimated completion date
+- Days remaining
+- Required weekly effort
+- Required monthly contribution
+
+For suitable increasing numeric goals:
+
+    Remaining amount = Target - Current progress
+
+    Required daily average = Remaining amount / Remaining days
+
+Adapt formulas for reduction goals, recurring habits and milestone-based goals.
+
+Clearly label projections as estimates.
+
+Do not predict success based solely on positive affirmations.
+
+---
+
+## 22. Goal priority management
+
+Support priorities:
+
+- Critical
+- High
+- Medium
+- Low
+- Someday
+
+Provide:
+
+- Top three active goals
+- Goal focus mode
+- Goal ranking
+- Eisenhower-inspired priority matrix
+- Importance versus urgency analysis
+- Effort versus impact analysis
+
+Allow users to limit the number of simultaneously active goals.
+
+Avoid overwhelming the dashboard with every historical ambition.
+
+---
+
+# DAILY MANIFESTATION STUDIO
+
+## 23. Manifestation dashboard
+
+Create a dedicated daily manifestation workspace.
+
+Display:
+
+- Today's affirmation
+- Personal vision statement
+- Daily intention
+- Morning visualization
+- Gratitude practice
+- Goal visualization
+- Future-self reflection
+- Evening manifestation review
+- Manifestation journal
+- Vision board shortcuts
+- Routine progress
+
+Use a calm, premium design.
+
+Provide optional background ambient sounds.
+
+Manifestation sessions must be user-controlled and freely skippable.
+
+Do not present manifestation as supernatural certainty or a substitute for practical effort.
+
+---
+
+## 24. Morning manifestation routine
+
+Create a configurable morning ritual.
+
+Default sequence:
+
+### Step 1 – Center yourself
+
+Optional quiet reflection or breathing timer.
+
+### Step 2 – Review your life vision
+
+Display selected vision statement.
+
+### Step 3 – Read affirmations
+
+Show personal and goal-specific affirmations.
+
+### Step 4 – Visualize your goals
+
+Display selected vision-board images.
+
+### Step 5 – Practice gratitude
+
+Record three things the user appreciates.
+
+### Step 6 – Set daily intention
+
+Write a meaningful intention for the day.
+
+### Step 7 – Choose practical actions
+
+Select up to three important actions that support personal goals.
+
+### Step 8 – Complete session
+
+Record completion and personal notes.
+
+Allow rearranging, enabling or disabling each step.
+
+Provide session durations:
+
+- 3 minutes
+- 5 minutes
+- 10 minutes
+- 15 minutes
+- Custom
+
+---
+
+## 25. Evening manifestation routine
+
+Create a reflective evening routine.
+
+Default questions:
+
+- What did I accomplish today?
+- What progress did I make toward my goals?
+- What am I grateful for today?
+- What challenge did I encounter?
+- What did I learn?
+- What can I improve tomorrow?
+- What is one action I can take tomorrow?
+
+Include:
+
+- Daily affirmation
+- Goal progress review
+- Gratitude journal
+- Tomorrow's intention
+- Optional visualization
+- Personal reflection
+
+Use nonjudgmental language when goals remain incomplete.
+
+Do not encourage guilt over missed routines.
+
+---
+
+## 26. Daily affirmation engine
+
+Create a comprehensive affirmation system.
+
+Categories:
+
+- Self-confidence
+- Financial discipline
+- Abundance mindset
+- Career growth
+- Business growth
+- Focus
+- Consistency
+- Discipline
+- Learning
+- Creativity
+- Health-supportive habits
+- Courage
+- Gratitude
+- Resilience
+- Self-belief
+- Relationships
+- Personal development
+
+Support:
+
+- Built-in original affirmations
+- Custom affirmations
+- Goal-specific affirmations
+- Favorite affirmations
+- Affirmation playlists
+- Scheduled affirmations
+- Daily random affirmation
+- Category-based selection
+- Affirmation history
+
+Allow users to edit every affirmation.
+
+Avoid guaranteed financial or medical outcome claims.
+
+---
+
+## 27. Personalized affirmations
+
+Allow creating affirmations manually.
+
+Examples:
+
+    I am capable of building a successful software business through consistent action.
+
+    I manage my money intentionally and make progress toward financial independence.
+
+    I improve my skills through focused learning and practical experience.
+
+    I take meaningful action toward my goals every day.
+
+    I am becoming more disciplined, organized and confident.
+
+Provide affirmation formats:
+
+- I am
+- I choose
+- I can
+- I am becoming
+- I am working toward
+- I believe
+- I appreciate
+- I commit to
+
+Associate affirmations with one or more goals.
+
+Allow optional AI-assisted rewriting.
+
+---
+
+## 28. Affirmation audio player
+
+Support reading affirmations aloud.
+
+Features:
+
+- Android TextToSpeech
+- Optional offline voices
+- User-recorded affirmations
+- Voice recording
+- Playback
+- Repeat affirmations
+- Affirmation playlists
+- Adjustable speech speed
+- Adjustable pause between affirmations
+- Background ambient audio
+- Sleep timer
+- Background playback through supported media services
+
+Support English, Hindi, Marathi and other available languages.
+
+Request microphone permission only when recording.
+
+Store personal recordings privately.
+
+Do not upload recordings automatically.
+
+---
+
+## 29. Manifestation writing methods
+
+Provide optional structured writing methods inspired by:
+
+- 3-6-9 journaling
+- 5×55 writing
+- Future-self journaling
+- Scripting
+- Gratitude writing
+- Daily intention writing
+- Vision statement repetition
+- Letter to future self
+- Goal visualization journaling
+
+### 3-6-9 method
+
+Allow writing a selected intention:
+
+- Three times in the morning
+- Six times in the afternoon
+- Nine times in the evening
+
+### 5×55 method
+
+Provide an optional five-day journaling challenge with customizable repetition targets.
+
+Allow changing the number of repetitions and skipping sessions.
+
+Explain that these methods are reflective writing rituals, not scientifically established mechanisms that guarantee external outcomes.
+
+Do not create fear or pressure when a repetition is missed.
+
+---
+
+## 30. Future-self journal
+
+Create a dedicated future-self writing workspace.
+
+Allow users to write about:
+
+- Their ideal future
+- Their future lifestyle
+- Career achievements
+- Financial independence
+- Personal growth
+- Healthy routines
+- Relationships
+- Dream projects
+- Long-term ambitions
+
+Provide writing prompts:
+
+- What does my ideal ordinary day look like?
+- What skills have I developed?
+- What habits support my future life?
+- What challenges have I learned to manage?
+- What am I doing today to move toward this vision?
+
+Distinguish future aspirations from completed real-world achievements.
+
+---
+
+## 31. Letter to future self
+
+Allow users to create letters addressed to their future selves.
+
+Fields:
+
+- Letter title
+- Written date
+- Scheduled opening date
+- Letter content
+- Related goals
+- Optional images
+- Privacy settings
+
+Support:
+
+- Create letter
+- Edit before sealing
+- Seal letter
+- Unlock on configured date
+- Reminder when available
+- Archive letter
+
+Use application-level locking with clear limitations.
+
+Do not describe a local date restriction as tamper-proof encryption.
+
+---
+
+## 32. Guided visualization sessions
+
+Create customizable guided visualization sessions.
+
+Session categories:
+
+- Ideal future
+- Career success
+- Business growth
+- Financial goals
+- Personal confidence
+- Health-supportive routines
+- Learning and development
+- Peaceful evening reflection
+- Goal achievement rehearsal
+
+Each session can contain:
+
+- Introductory text
+- Affirmations
+- Vision-board images
+- Visualization prompts
+- Reflection timer
+- Ambient sound
+- Closing practical action
+
+Allow:
+
+- Start
+- Pause
+- Resume
+- Skip step
+- Stop
+- Select duration
+- Save session notes
+
+Include process visualization, such as imagining the actual steps needed to complete a goal, rather than focusing exclusively on the desired outcome.
+
+---
+
+# DIGITAL VISION BOARD
+
+## 33. Vision board manager
+
+Create a beautiful digital vision board studio.
+
+Allow multiple boards:
+
+- My Life Vision
+- Yearly Vision
+- Career Vision
+- Financial Freedom
+- Dream Business
+- Dream Home
+- Health and Fitness
+- Travel
+- Family
+- Personal Development
+- Custom
+
+Each board should support:
+
+- Images
+- Text
+- Quotes
+- Affirmations
+- Goal cards
+- Milestone cards
+- Progress indicators
+- Icons
+- Personal notes
+
+Allow linking vision-board elements to actual goals.
+
+---
+
+## 34. Vision board editor
+
+Create a visual drag-and-drop canvas.
+
+Support:
+
+- Add image
+- Add text
+- Add quote
+- Add affirmation
+- Add goal
+- Add shape
+- Move element
+- Resize element
+- Rotate element
+- Change layer order
+- Crop image
+- Change opacity
+- Change background
+- Add gradient
+- Add border
+- Add shadows
+- Undo
+- Redo
+
+Use device-independent canvas coordinates.
+
+Preserve the layout across screen sizes.
+
+Support pinch-to-zoom and canvas panning.
+
+Use efficient image loading.
+
+---
+
+## 35. Vision board templates
+
+Provide at least 15 templates:
+
+- Classic photo collage
+- Minimal manifestation board
+- Luxury lifestyle
+- Career roadmap
+- Financial freedom
+- Dream home
+- Travel dreams
+- Health and fitness
+- Entrepreneur vision
+- Annual goals
+- Dream life
+- Personal development
+- Daily intention
+- Dark aesthetic
+- Custom canvas
+
+Support aspect ratios:
+
+- Phone wallpaper
+- Portrait
+- Landscape
+- Square
+- Tablet
+- Custom
+
+---
+
+## 36. Vision board wallpapers
+
+Allow exporting vision boards as:
+
+- PNG
+- JPEG
+- PDF through a compatible generator
+- Phone wallpaper image
+
+Support:
+
+- Home-screen wallpaper where permitted
+- Lock-screen wallpaper where permitted
+- Home and lock screen
+- Manual wallpaper export
+
+Optional wallpaper rotation:
+
+- Daily
+- Weekly
+- Monthly
+- Selected vision board
+- Selected affirmation
+
+Use supported Android wallpaper APIs.
+
+Do not bypass system restrictions.
+
+Keep sensitive financial or private goals hidden from wallpaper exports unless explicitly selected.
+
+---
+
+## 37. Vision slideshow
+
+Create a fullscreen vision board slideshow.
+
+Features:
+
+- Automatic image transitions
+- Fade animation
+- Gentle zoom effect
+- Affirmation overlay
+- Goal title
+- Personal motivation statement
+- Optional goal progress
+- Background music
+- Text-to-speech
+- Manual navigation
+- Slideshow duration
+
+Allow creating morning and evening slideshow playlists.
+
+Provide reduced-motion settings.
+
+---
+
+# FINANCIAL AND CAREER GOALS
+
+## 38. Financial goal manager
+
+Create specialized financial goal tracking.
+
+Goal types:
+
+- Emergency fund
+- Savings target
+- Debt repayment
+- Additional income
+- Business revenue
+- Recurring revenue
+- Investment contribution tracking
+- Dream home fund
+- Dream car fund
+- Travel fund
+- Retirement savings
+- Education fund
+- Custom financial goal
+
+Fields:
+
+- Starting balance
+- Target amount
+- Current amount
+- Target date
+- Monthly planned contribution
+- Actual contribution
+- Associated income or expense category
+
+Use decimal-safe monetary calculations.
+
+Support INR and configurable currencies.
+
+Do not assume expected income is guaranteed.
+
+---
+
+## 39. Debt-free goal tracker
+
+Support manual tracking of:
+
+- Loan balance
+- Credit card balance
+- Personal debt
+- Business debt
+- EMI obligations
+- Other liabilities
+
+Display:
+
+- Starting debt
+- Current outstanding debt
+- Total repaid
+- Remaining debt
+- Target repayment date
+- Monthly repayment target
+- Repayment history
+
+Allow tracking additional repayments.
+
+Include interest and fees when calculating projections, if sufficient information is available.
+
+Label simplified estimates accordingly.
+
+Integrate Apex Finance through authorized read capabilities.
+
+Do not initiate payments.
+
+---
+
+## 40. Income goal tracker
+
+Allow defining income targets such as:
+
+- Monthly salary target
+- Monthly freelance income
+- Annual business revenue
+- Secondary income
+- Third income source
+- Recurring maintenance income
+- Product revenue
+- Passive income aspirations
+
+Display:
+
+- Income target
+- Actual recorded income
+- Confirmed expected income
+- Uncertain opportunities
+- Remaining target
+- Progress percentage
+
+Distinguish cash received from invoiced revenue.
+
+Integrate Apex Business Studio and Apex Finance where available.
+
+---
+
+## 41. Career and skill goals
+
+Support:
+
+- Learn new programming language
+- Complete online course
+- Earn certification
+- Improve technical skill
+- Complete portfolio project
+- Prepare for interview
+- Apply for promotion
+- Build software product
+- Launch freelance service
+- Complete professional project
+
+Track:
+
+- Study hours
+- Completed lessons
+- Completed exercises
+- Projects created
+- Certificates earned
+- Skill milestones
+- Practice sessions
+
+Allow attaching notes and supporting documents.
+
+Integrate Apex Reader, Apex DevKit and Apex Business Studio where authorized.
+
+---
+
+## 42. Personal business goals
+
+Create business-oriented goal templates.
+
+Examples:
+
+- Acquire new clients
+- Increase monthly recurring revenue
+- Launch SaaS product
+- Publish Android application
+- Create portfolio website
+- Develop software product
+- Improve lead conversion
+- Increase project profitability
+- Build maintenance service packages
+
+Use Apex Business Studio as the authoritative source for business metrics when integrated.
+
+Do not duplicate CRM or invoice databases.
+
+---
+
+# HABIT MANAGEMENT
+
+## 43. Habit tracker
+
+Support habits such as:
+
+- Wake up on time
+- Read
+- Exercise
+- Drink water
+- Practice gratitude
+- Complete morning manifestation
+- Complete evening reflection
+- Learn programming
+- Work on personal project
+- Review finances
+- Meditate
+- Focus session
+- Write journal
+- Save money
+- Contact potential client
+
+Allow custom habits.
+
+Habit fields:
+
+- Name
+- Category
+- Target frequency
+- Target amount
+- Measurement unit
+- Start date
+- Reminder schedule
+- Linked goal
+- Color
+- Icon
+- Notes
+
+---
+
+## 44. Habit recurrence
+
+Support:
+
+- Daily
+- Specific weekdays
+- Weekly
+- Monthly
+- Every N days
+- X times per week
+- Multiple times per day
+- Custom schedules
+
+Allow:
+
+- Completion
+- Partial completion
+- Skip
+- Pause
+- Backdated entry with clear history
+- Edit future recurrence
+
+Keep historical completion records when recurrence changes.
+
+---
+
+## 45. Habit analytics
+
+Display:
+
+- Completion rate
+- Current streak
+- Longest streak
+- Weekly consistency
+- Monthly consistency
+- Calendar heatmap
+- Total completions
+- Goal contribution
+
+Distinguish skipped days from missed scheduled days.
+
+Do not count unscheduled days against habit completion.
+
+Provide optional grace periods.
+
+Do not shame users when habits are missed.
+
+---
+
+## 46. Habit stacking
+
+Allow users to create routines by linking habits.
+
+Example:
+
+    Wake up
+      → Drink water
+      → Read affirmations
+      → Visualize goals
+      → Review priorities
+      → Start work
+
+Support:
+
+- Morning routine
+- Evening routine
+- Development routine
+- Fitness routine
+- Weekend routine
+- Custom routine
+
+Allow reordering routine steps.
+
+Track completion independently for each step.
+
+---
+
+# JOURNAL AND GRATITUDE
+
+## 47. Personal journal
+
+Create a complete personal journaling system.
+
+Journal types:
+
+- Daily journal
+- Morning journal
+- Evening journal
+- Gratitude journal
+- Manifestation journal
+- Future-self journal
+- Achievement journal
+- Financial reflection
+- Career reflection
+- Learning journal
+- Dream journal
+- Custom
+
+Support:
+
+- Rich text or Markdown
+- Images
+- Voice notes
+- Mood selection
+- Tags
+- Goal association
+- Habit association
+- Search
+- Favorites
+- Calendar view
+
+Allow journal entries to remain entirely local.
+
+---
+
+## 48. Gratitude journal
+
+Provide daily gratitude prompts.
+
+Examples:
+
+- What am I thankful for today?
+- Who made my day better?
+- What opportunity did I receive?
+- What progress am I proud of?
+- What small moment brought me happiness?
+
+Allow writing one, three, five or any number of gratitude entries.
+
+Provide:
+
+- Morning gratitude
+- Evening gratitude
+- Gratitude history
+- Favorite gratitude entries
+- Random previous gratitude entry
+- Weekly gratitude reflection
+
+---
+
+## 49. Mood tracking
+
+Allow optional daily mood recording.
+
+Mood options:
+
+- Excellent
+- Happy
+- Calm
+- Motivated
+- Neutral
+- Tired
+- Stressed
+- Sad
+- Frustrated
+- Custom
+
+Allow adding context and notes.
+
+Display personal mood trends without generating diagnoses.
+
+Do not claim to detect mental health conditions from journal entries.
+
+Mood records must remain private by default.
+
+---
+
+## 50. Daily reflection
+
+Provide structured daily reviews.
+
+Questions:
+
+- What were my three most important actions?
+- What did I complete?
+- What did I learn?
+- What obstacle did I face?
+- What helped me stay focused?
+- What should I change tomorrow?
+- What achievement am I proud of?
+
+Automatically include actual completed goals and habits.
+
+Allow editing the generated review.
+
+---
+
+## 51. Weekly reflection
+
+Create a guided weekly review.
+
+Display:
+
+- Weekly goals completed
+- Actions completed
+- Habit consistency
+- Progress toward yearly goals
+- Financial goal updates
+- Manifestation sessions
+- Journal entries
+- Weekly achievements
+
+Reflection prompts:
+
+- What worked well?
+- What did not work?
+- What should I continue?
+- What should I stop?
+- What should I start?
+- What are next week's priorities?
+
+---
+
+## 52. Monthly reflection
+
+Generate a monthly personal progress report.
+
+Include:
+
+- Monthly goals
+- Completed milestones
+- Financial target progress
+- Career progress
+- Reading progress
+- Habit consistency
+- Manifestation routine completion
+- Personal achievements
+- Lessons learned
+- Upcoming priorities
+
+Allow creating next month's goals from the review.
+
+Do not automatically carry every unfinished goal forward.
+
+---
+
+## 53. Annual life review
+
+Create a dedicated annual review experience.
+
+Include:
+
+- Yearly vision
+- Goals achieved
+- Goals still in progress
+- Financial progress
+- Career milestones
+- Business achievements
+- Personal development
+- Health-supportive habits
+- Books completed
+- Important experiences
+- Lessons learned
+- Gratitude highlights
+- Next year's intentions
+
+Generate an exportable Year in Review PDF.
+
+Use actual user records.
+
+Allow adding personal reflections and images.
+
+---
+
+# REMINDERS AND NOTIFICATIONS
+
+## 54. Advanced reminder engine
+
+Support reminders for:
+
+- Daily goals
+- Weekly goals
+- Monthly goals
+- Yearly goals
+- Goal milestones
+- Habit completion
+- Morning manifestation
+- Afternoon affirmations
+- Evening reflection
+- Gratitude journal
+- Vision board review
+- Future-self letters
+- Financial contributions
+- Weekly review
+- Monthly review
+- Annual review
+
+Allow multiple reminders per goal.
+
+Support:
+
+- One-time
+- Daily
+- Weekly
+- Monthly
+- Yearly
+- Specific weekdays
+- Custom recurrence
+- Before target date
+- After missed scheduled action
+- Before milestone deadline
+
+Use timezone-aware scheduling.
+
+Handle changes in device time and timezone.
+
+---
+
+## 55. Reminder reliability
+
+Use appropriate Android scheduling mechanisms.
+
+Use AlarmManager for eligible user-requested time-sensitive reminders.
+
+Use WorkManager for deferrable background work.
+
+Handle:
+
+- Device reboot
+- Application update
+- Timezone change
+- Date and time change
+- Notification permission revocation
+- Exact alarm permission restrictions
+- Battery optimization
+- Process termination
+
+Reschedule eligible reminders when necessary.
+
+Clearly communicate when the operating system may delay notifications.
+
+Do not promise exact reminder delivery on every device.
+
+Do not require unrestricted battery optimization exemptions by default.
+
+---
+
+## 56. Interactive notifications
+
+Allow notification actions:
+
+- Mark goal complete
+- Open goal
+- Complete habit
+- Snooze
+- Reschedule
+- Start manifestation
+- Read affirmation
+- Open journal
+- Start daily review
+
+Snooze options:
+
+- 5 minutes
+- 15 minutes
+- 30 minutes
+- 1 hour
+- Tomorrow
+- Custom
+
+Prevent duplicate completion when an action is retried.
+
+Provide privacy-safe lock-screen notifications.
+
+---
+
+## 57. Motivational reminders
+
+Create configurable motivational notification categories:
+
+- Morning motivation
+- Daily affirmation
+- Focus reminder
+- Goal reminder
+- Financial discipline reminder
+- Learning reminder
+- Consistency reminder
+- Evening reflection
+- Weekly vision review
+
+Example notifications:
+
+    Your future is built through the actions you take today.
+
+    Choose one meaningful action that moves you closer to your goal.
+
+    Review your vision and identify your next practical step.
+
+Allow users to select frequency.
+
+Provide quiet hours.
+
+Allow completely disabling motivational notifications.
+
+---
+
+## 58. Smart goal reminders
+
+Implement optional context-aware reminder rules.
+
+Examples:
+
+- A monthly goal is approaching its deadline.
+- A scheduled goal review has not occurred.
+- A milestone remains incomplete.
+- Progress is below the user's configured target.
+- The user has a planned manifestation session.
+- A savings contribution is due.
+- A goal has not been reviewed for a configurable period.
+
+Use deterministic rules.
+
+Do not infer emotional conditions or motivation from missing data.
+
+Do not send excessive reminders.
+
+---
+
+# LIFE PLANNING AND PRODUCTIVITY
+
+## 59. Life calendar
+
+Create a unified calendar.
+
+Views:
+
+- Daily
+- Weekly
+- Monthly
+- Yearly
+- Agenda
+
+Display:
+
+- Goal deadlines
+- Milestones
+- Daily actions
+- Habit schedules
+- Manifestation sessions
+- Goal reviews
+- Financial targets
+- Future-self letters
+
+Provide category filters.
+
+Integrate Apex Planner optionally.
+
+---
+
+## 60. Goal timeline
+
+Create a visual life roadmap.
+
+Display:
+
+- Current year
+- Future years
+- Planned milestones
+- Goal completion dates
+- Long-term visions
+- Major personal achievements
+
+Support:
+
+- Horizontal timeline
+- Vertical timeline
+- Yearly overview
+- Category filters
+- Interactive goal cards
+
+Allow viewing the relationship between short-term actions and long-term goals.
+
+---
+
+## 61. Life balance wheel
+
+Create an interactive Wheel of Life.
+
+Default dimensions:
+
+- Career
+- Finance
+- Health
+- Family
+- Relationships
+- Personal development
+- Recreation
+- Purpose
+- Environment
+- Emotional well-being
+
+Allow the user to rate each category from 0 to 10.
+
+Track ratings over time.
+
+Show radar-chart visualization.
+
+Allow linking improvement goals to individual dimensions.
+
+Clearly describe scores as subjective personal assessments, not objective measures of life quality.
+
+---
+
+## 62. Personal bucket list
+
+Create a lifetime experience tracker.
+
+Categories:
+
+- Places to visit
+- Experiences
+- Career achievements
+- Financial achievements
+- Dream purchases
+- Skills to learn
+- Books to read
+- Business ideas
+- Personal challenges
+- Custom
+
+Support:
+
+- Add item
+- Add image
+- Add estimated cost
+- Target date
+- Priority
+- Convert into goal
+- Mark completed
+- Add experience notes
+
+---
+
+## 63. Goal obstacle planner
+
+Allow identifying possible obstacles.
+
+Fields:
+
+- Obstacle
+- Related goal
+- Likelihood assessment
+- Impact assessment
+- Preventive action
+- Alternative plan
+- Required resources
+- Review date
+
+Support mental contrasting and implementation intentions.
+
+Example:
+
+    Desired outcome:
+        Complete my software product.
+
+    Possible obstacle:
+        Limited free time.
+
+    If-then plan:
+        If I have only 30 minutes available, I will complete one small development task.
+
+Allow creating practical actions from obstacle plans.
+
+---
+
+## 64. Accountability system
+
+Provide optional personal accountability tools.
+
+Support:
+
+- Personal commitments
+- Weekly check-ins
+- Progress reviews
+- Commitment reminders
+- Exportable goal summary
+- User-initiated sharing with an accountability partner
+
+Do not automatically share private goals, financial data or journal entries.
+
+---
+
+## 65. Focus sessions
+
+Provide an optional focus timer.
+
+Support:
+
+- 15-minute session
+- 25-minute Pomodoro
+- 45-minute session
+- 50-minute session
+- 60-minute session
+- Custom duration
+
+Allow linking focus sessions to goals and actions.
+
+Track actual focus duration.
+
+Integrate Apex Planner rather than duplicating its full time-blocking system when available.
+
+---
+
+# ANALYTICS AND ACHIEVEMENTS
+
+## 66. Personal analytics dashboard
+
+Display:
+
+- Total active goals
+- Completed goals
+- Goals by category
+- Yearly progress
+- Monthly progress
+- Weekly completion
+- Daily action completion
+- Habit consistency
+- Manifestation routine completion
+- Financial progress
+- Reading progress
+- Focus hours
+- Personal achievements
+
+Provide time-range selection.
+
+Use real stored records.
+
+---
+
+## 67. Progress visualization
+
+Create professional charts:
+
+- Goal progress line chart
+- Monthly goal completion bar chart
+- Category distribution
+- Goal timeline
+- Financial target progress
+- Habit heatmap
+- Reading progress
+- Focus time trend
+- Life balance radar chart
+- Annual progress calendar
+
+Include accessible textual alternatives.
+
+Do not create misleading composite success scores.
+
+If an optional consistency score is provided, document its exact calculation.
+
+---
+
+## 68. Achievement system
+
+Provide optional achievements:
+
+- First goal created
+- First goal completed
+- First milestone completed
+- Seven days of consistent habits
+- First financial milestone
+- First monthly review
+- First yearly review
+- Ten completed goals
+- Twenty completed focus sessions
+- First vision board
+- First gratitude journal
+- Personal record achieved
+
+Create:
+
+- Achievement gallery
+- Achievement date
+- Related goal
+- Personal achievement note
+- Optional celebration animation
+
+Allow disabling gamification.
+
+Avoid manipulative streak mechanics.
+
+---
+
+## 69. Personal victory journal
+
+Create a dedicated record of personal wins.
+
+Allow recording:
+
+- Goal achievements
+- Business achievements
+- Financial milestones
+- Career achievements
+- Personal breakthroughs
+- Learning achievements
+- New experiences
+- Small daily victories
+
+Provide a searchable victory timeline.
+
+Allow adding images and notes.
+
+Include a weekly and monthly victory summary.
+
+---
+
+# AI ASSISTANT INTEGRATION
+
+## 70. Optional AI personal growth assistant
+
+Integrate Apex AI Assistant or user-configured AI providers.
+
+Support:
+
+- Suggest goal descriptions
+- Convert ambitions into SMART goals
+- Break goals into milestones
+- Suggest practical daily actions
+- Generate personalized affirmations
+- Generate reflection prompts
+- Summarize journal entries
+- Prepare weekly reviews
+- Prepare monthly plans
+- Suggest obstacle mitigation
+- Generate vision-board image prompts
+
+Do not require AI for ordinary functionality.
+
+Use deterministic calculations for goal progress.
+
+Never fabricate achievements or financial records.
+
+Do not claim AI can predict personal destiny or guarantee goal achievement.
+
+Require permission before transmitting private journal content to remote providers.
+
+---
+
+## 71. Natural-language goal creation
+
+Support optional commands such as:
+
+    I want to save ₹5 lakh by the end of next year.
+
+    Remind me every morning at 7 AM to review my vision board.
+
+    Create a goal to launch my Android application within three months.
+
+    I want to read two books every month.
+
+    Help me plan my annual freelance income target.
+
+    Create a 10-minute evening gratitude routine.
+
+Convert requests into structured goal proposals.
+
+Display extracted dates, values, schedules and milestones.
+
+Require user review before saving.
+
+Use Apex AI Assistant for interpretation and Apex Automate for approved cross-application workflows.
+
+---
+
+## 72. AI daily guidance
+
+Provide an optional daily planning assistant.
+
+Use:
+
+- Active goals
+- Upcoming milestones
+- Pending daily actions
+- Scheduled habits
+- Available user-configured time
+- Recent progress
+
+Generate:
+
+- Suggested top three priorities
+- Suggested practical actions
+- Personalized motivational message
+- Relevant affirmation
+- Suggested reflection prompt
+
+Do not pretend to know the user's actual availability unless supplied or authorized.
+
+---
+
+# MOTIVATIONAL CONTENT
+
+## 73. Motivational quote library
+
+Create a library of original motivational messages.
+
+Categories:
+
+- Discipline
+- Success
+- Consistency
+- Business
+- Learning
+- Courage
+- Focus
+- Financial responsibility
+- Self-confidence
+- Resilience
+- Personal growth
+- Gratitude
+
+Support:
+
+- Daily quote
+- Favorite quote
+- Custom quote
+- Random quote
+- Quote search
+- Quote history
+- Share quote
+
+Do not falsely attribute quotations to famous people.
+
+Use original messages or properly sourced public-domain and licensed content.
+
+---
+
+## 74. Motivational wallpaper generator
+
+Create an integrated quote wallpaper editor.
+
+Support:
+
+- Background image
+- Gradient background
+- Quote
+- Affirmation
+- Goal statement
+- Typography
+- Font size
+- Text alignment
+- Text shadow
+- Text color
+- Overlay opacity
+- Image positioning
+
+Export:
+
+- 1080 × 1920
+- 1080 × 2400
+- Device-specific wallpaper resolution
+- Custom resolution
+- Square social image
+
+Allow applying a wallpaper through supported Android APIs.
+
+Provide live preview.
+
+---
+
+## 75. Ambient sound and reflection timer
+
+Provide optional ambient audio.
+
+Categories:
+
+- Rain
+- Ocean
+- Forest
+- Soft instrumental
+- White noise
+- Brown noise
+- Silence
+
+Use original, public-domain or appropriately licensed audio.
+
+Support:
+
+- Volume
+- Loop
+- Timer
+- Fade in
+- Fade out
+- Background playback
+- Mix with affirmation voice where supported
+
+Do not claim particular frequencies guarantee wealth, healing or manifestation outcomes.
+
+---
+
+# USER INTERFACE
+
+## 76. Premium visual design
+
+Create an elegant, inspirational, luxurious interface.
+
+Default palette:
+
+- Background: #080C14
+- Surface: #111827
+- Elevated surface: #1E293B
+- Primary accent: #A78BFA
+- Secondary accent: #F5C76B
+- Manifestation accent: #C4B5FD
+- Success: #22C55E
+- Financial accent: #10B981
+- Career accent: #38BDF8
+- Warning: #F59E0B
+- Error: #EF4444
+- Primary text: #F8FAFC
+- Secondary text: #94A3B8
+
+Use:
+
+- Subtle gradients
+- Premium typography
+- Beautiful vision-board cards
+- Animated progress rings
+- Smooth screen transitions
+- Glass-inspired surfaces where readable
+- Calm manifestation interfaces
+- Minimal journal editor
+- Professional charts
+- Accessible contrast
+
+Do not sacrifice readability for visual effects.
+
+---
+
+## 77. Application themes
+
+Provide at least 15 themes:
+
+1. Vision Purple
+2. Royal Gold
+3. Midnight AMOLED
+4. Cosmic Dreams
+5. Emerald Growth
+6. Ocean Calm
+7. Sunrise
+8. Sunset Motivation
+9. Minimal White
+10. Forest Focus
+11. Rose Quartz
+12. Deep Navy
+13. Vintage Journal
+14. Material You
+15. Custom Theme
+
+Allow separate themes for:
+
+- Main application
+- Manifestation screen
+- Journal
+- Vision board
+- Widgets
+
+Support reduced motion.
+
+---
+
+## 78. Daily dashboard customization
+
+Allow the user to show or hide:
+
+- Daily affirmation
+- Vision statement
+- Daily goals
+- Weekly goals
+- Monthly progress
+- Yearly progress
+- Financial targets
+- Habits
+- Morning ritual
+- Evening ritual
+- Gratitude
+- Journal shortcut
+- Vision board
+- Motivational quote
+- Focus timer
+
+Allow drag-and-drop dashboard ordering.
+
+Persist configuration locally.
+
+---
+
+## 79. Home-screen widgets
+
+Create widgets for:
+
+- Daily affirmation
+- Today's goals
+- Yearly goal progress
+- Monthly goal progress
+- Financial goal
+- Vision board
+- Daily quote
+- Habit checklist
+- Daily intention
+- Morning manifestation
+- Countdown to goal
+- Quick journal entry
+
+Allow multiple widget instances with different goals.
+
+Provide configurable widget colors.
+
+Do not display private goals on widgets without authorization.
+
+---
+
+## 80. Accessibility
+
+Implement:
+
+- TalkBack support
+- Large text support
+- High-contrast themes
+- Reduced motion
+- Accessible progress indicators
+- Large touch targets
+- Keyboard support where applicable
+- Text-to-speech
+- Alternatives to gesture-only controls
+
+Make all important actions accessible.
+
+---
+
+## 81. Required application screens
+
+Implement:
+
+1. Splash
+2. Onboarding
+3. Today dashboard
+4. Life vision
+5. Goal category manager
+6. All goals
+7. Lifetime goals
+8. Long-term goals
+9. Yearly goals
+10. Quarterly goals
+11. Monthly goals
+12. Weekly goals
+13. Daily goals
+14. Goal creation wizard
+15. Goal details
+16. Goal progress editor
+17. Goal milestones
+18. Goal action plan
+19. Goal obstacles
+20. Goal timeline
+21. Goal calendar
+22. Goal templates
+23. Financial goals
+24. Savings tracker
+25. Debt-free tracker
+26. Income tracker
+27. Career goals
+28. Skill goals
+29. Business goals
+30. Habit dashboard
+31. Habit creation
+32. Habit calendar
+33. Habit analytics
+34. Routine builder
+35. Manifestation dashboard
+36. Morning manifestation
+37. Evening manifestation
+38. Affirmation library
+39. Affirmation editor
+40. Affirmation audio player
+41. Affirmation recording
+42. Manifestation methods
+43. 3-6-9 journal
+44. Future-self journal
+45. Letter to future self
+46. Guided visualization
+47. Vision board gallery
+48. Vision board editor
+49. Vision board slideshow
+50. Wallpaper generator
+51. Personal journal
+52. Journal editor
+53. Gratitude journal
+54. Mood tracker
+55. Daily review
+56. Weekly review
+57. Monthly review
+58. Annual review
+59. Life balance wheel
+60. Bucket list
+61. Focus timer
+62. Progress analytics
+63. Achievement gallery
+64. Victory journal
+65. Motivational quotes
+66. Notification manager
+67. Reminder editor
+68. Widget settings
+69. AI assistant
+70. Apex integrations
+71. Backup
+72. Restore
+73. Theme gallery
+74. Custom theme editor
+75. Privacy settings
+76. Accessibility settings
+77. General settings
+78. Diagnostics
+79. About application
+
+Implement screens progressively.
+
+Do not create nonfunctional placeholders.
+
+---
+
+# DATABASE ARCHITECTURE
+
+## 82. Room SQLite database
+
+Create entities:
+
+### Goal management
+
+- life_categories
+- life_visions
+- goals
+- goal_relationships
+- goal_milestones
+- goal_actions
+- goal_progress_entries
+- goal_status_history
+- goal_dependencies
+- goal_obstacles
+- goal_reviews
+- goal_templates
+- goal_attachments
+- goal_reminders
+
+### Planning
+
+- yearly_plans
+- quarterly_plans
+- monthly_plans
+- weekly_plans
+- daily_plans
+- daily_priorities
+
+### Manifestation
+
+- affirmations
+- affirmation_categories
+- affirmation_playlists
+- affirmation_playlist_items
+- affirmation_audio_files
+- manifestation_routines
+- manifestation_routine_steps
+- manifestation_sessions
+- manifestation_session_entries
+- manifestation_methods
+- manifestation_writing_entries
+- visualization_sessions
+- future_self_letters
+
+### Vision boards
+
+- vision_boards
+- vision_board_elements
+- vision_board_templates
+- vision_board_goal_links
+- vision_board_exports
+
+### Habits
+
+- habits
+- habit_schedules
+- habit_occurrences
+- habit_completions
+- routine_templates
+- routine_steps
+- routine_sessions
+
+### Journals
+
+- journal_entries
+- journal_attachments
+- journal_tags
+- gratitude_entries
+- mood_entries
+- reflection_entries
+- victory_entries
+
+### Finance
+
+- financial_goal_details
+- financial_goal_contributions
+- debt_goal_details
+- debt_repayment_entries
+- income_goal_entries
+
+### Other modules
+
+- bucket_list_items
+- life_balance_assessments
+- life_balance_ratings
+- focus_sessions
+- achievement_definitions
+- earned_achievements
+- motivational_quotes
+- favorite_quotes
+- notification_rules
+- notification_occurrences
+- notification_history
+- user_preferences
+- theme_configurations
+- widget_configurations
+- backup_records
+- integration_permissions
+- security_events
+
+Use:
+
+- UUID identifiers where appropriate
+- Foreign keys
+- Unique constraints
+- Indexes
+- Transactions
+- Reactive database queries
+- Room migrations
+- Full-text search
+
+Store monetary values using integer minor units or reviewed decimal-safe representations.
+
+Store images and recordings outside ordinary database rows.
+
+---
+
+## 83. Recurrence data model
+
+Separate recurring templates from generated occurrences.
+
+A recurrence template should contain:
+
+- Recurrence identifier
+- Frequency
+- Interval
+- Selected weekdays
+- Local scheduled time
+- Timezone
+- Start date
+- Optional end date
+- Active status
+
+An occurrence should contain:
+
+- Occurrence identifier
+- Template identifier
+- Scheduled date
+- Scheduled time
+- Completion status
+- Completion timestamp
+- Reschedule reference
+
+Prevent duplicate occurrence generation.
+
+Preserve completed occurrence history when recurrence settings change.
+
+---
+
+## 84. Goal progress calculation rules
+
+For increasing numeric goals:
+
+    Progress = (Current - Starting) / (Target - Starting)
+
+For reduction goals:
+
+    Progress = (Starting - Current) / (Starting - Target)
+
+Handle zero denominators and invalid targets.
+
+Keep raw progress values.
+
+Allow dashboard percentages to be visually capped at 100 percent while separately showing overachievement.
+
+For milestone-based goals:
+
+    Progress = Completed milestone weight / Total milestone weight
+
+For habit-based goals:
+
+    Progress = Completed scheduled occurrences / Eligible scheduled occurrences
+
+Document all formulas.
+
+Do not average unrelated goal percentages into a misleading universal life success score.
+
+---
+
+# PRIVACY AND SECURITY
+
+## 85. Personal information protection
+
+Protect:
+
+- Financial goals
+- Journal entries
+- Future-self letters
+- Personal recordings
+- Private vision boards
+- Family goals
+- Personal photographs
+- Life assessments
+
+Implement:
+
+- Optional biometric lock
+- PIN-based application lock
+- Configurable inactivity timeout
+- Android Keystore-backed encryption where appropriate
+- Secure storage for sensitive information
+- Private notification content
+- Protected widget settings
+- Optional screenshot protection for sensitive screens
+
+Use reviewed encryption libraries.
+
+Do not describe a biometric screen lock alone as complete database encryption.
+
+Do not automatically upload private information.
+
+---
+
+## 86. Private mode
+
+Provide private flags for:
+
+- Goal
+- Journal entry
+- Affirmation
+- Vision board
+- Future-self letter
+- Financial target
+
+Exclude private records from:
+
+- Public widgets
+- Notifications containing sensitive details
+- Shared reports
+- Global search when locked
+- Unapproved AI processing
+
+Allow temporary authorized access.
+
+---
+
+## 87. Backup and restoration
+
+Support encrypted offline backups.
+
+Include selected:
+
+- Goals
+- Milestones
+- Actions
+- Habits
+- Affirmations
+- Manifestation history
+- Vision boards
+- Images
+- Audio recordings
+- Journal entries
+- Financial goals
+- Achievements
+- Settings
+
+Provide:
+
+- Manual backup
+- Selective backup
+- Scheduled backup where supported
+- Backup integrity verification
+- Restore preview
+- Merge restoration
+- Replace restoration with confirmation
+
+Use portable authenticated encryption with a user-controlled recovery method.
+
+Never store the backup password in the backup itself.
+
+Integrate Apex Backup and Apex Connect optionally.
+
+---
+
+## 88. Optional PHP/MySQL synchronization
+
+The initial application must be completely offline.
+
+Future optional synchronization may use:
+
+- Procedural PHP
+- Prepared mysqli statements
+- MySQL
+- REST APIs
+- HTTPS
+- JWT authentication
+- Refresh token rotation
+- Device registration
+- Incremental synchronization
+
+Support:
+
+- User-controlled synchronization
+- Record revisions
+- Conflict resolution
+- Deleted-record tombstones
+- Encrypted sensitive records
+- Device revocation
+
+Do not require the backend for normal goal management.
+
+---
+
+# APEX ECOSYSTEM INTEGRATION
+
+## 89. Integration capabilities
+
+### Apex Planner
+
+- Create goal-linked tasks.
+- Synchronize approved deadlines.
+- Create focus sessions.
+- Manage calendar reminders.
+
+### Apex Finance
+
+- Retrieve authorized savings progress.
+- Retrieve income summaries.
+- Retrieve debt balances.
+- Update financial goal progress from approved records.
+
+### Apex Business Studio
+
+- Retrieve freelance revenue.
+- Retrieve project milestones.
+- Retrieve business targets.
+- Associate business achievements.
+
+### Apex Reader
+
+- Retrieve completed book counts.
+- Retrieve reading hours.
+- Update reading goals.
+
+### Apex AI Assistant
+
+- Natural-language goal creation.
+- Personalized affirmations.
+- Practical action plans.
+- Journal summaries.
+- Reflection prompts.
+
+### Apex Automate
+
+- Trigger approved routines.
+- Generate scheduled review workflows.
+- Create reminders.
+- Execute authorized backup schedules.
+
+### Apex Launcher
+
+Expose registered commands:
+
+    vision today
+    vision goals
+    vision yearly
+    vision monthly
+    vision daily
+    vision manifest
+    vision affirmations
+    vision board
+    vision journal
+    vision gratitude
+    vision progress
+    vision finance
+    vision review
+    vision focus
+
+Use verified Apex Core SDK capability contracts.
+
+Do not access another application's private database directly.
+
+Require authorization for cross-application data sharing.
+
+---
+
+# PROJECT STRUCTURE
+
+## 90. Modular repository
+
+Create:
+
+    ApexVision/
+    ├── app/
+    ├── build-logic/
+    ├── gradle/
+    ├── core/
+    │   ├── common/
+    │   ├── model/
+    │   ├── database/
+    │   ├── datastore/
+    │   ├── security/
+    │   ├── notifications/
+    │   ├── scheduling/
+    │   ├── designsystem/
+    │   └── sdk-integration/
+    ├── engine/
+    │   ├── goals/
+    │   ├── progress/
+    │   ├── milestones/
+    │   ├── recurrence/
+    │   ├── habits/
+    │   ├── manifestation/
+    │   ├── affirmations/
+    │   ├── visionboard/
+    │   ├── journal/
+    │   ├── finance/
+    │   ├── analytics/
+    │   └── backup/
+    ├── feature/
+    │   ├── onboarding/
+    │   ├── dashboard/
+    │   ├── lifevision/
+    │   ├── goals/
+    │   ├── yearly/
+    │   ├── quarterly/
+    │   ├── monthly/
+    │   ├── weekly/
+    │   ├── daily/
+    │   ├── milestones/
+    │   ├── financialgoals/
+    │   ├── habits/
+    │   ├── routines/
+    │   ├── manifestation/
+    │   ├── affirmations/
+    │   ├── visualization/
+    │   ├── visionboard/
+    │   ├── wallpaper/
+    │   ├── journal/
+    │   ├── gratitude/
+    │   ├── futureself/
+    │   ├── reflections/
+    │   ├── lifebalance/
+    │   ├── bucketlist/
+    │   ├── achievements/
+    │   ├── analytics/
+    │   ├── reminders/
+    │   ├── aiassistant/
+    │   ├── backup/
+    │   ├── integrations/
+    │   └── settings/
+    ├── services/
+    ├── widgets/
+    ├── backend-optional/
+    ├── integration-tests/
+    ├── benchmarks/
+    ├── docs/
+    └── .github/workflows/
+
+Use practical module boundaries.
+
+Do not create unnecessary empty Gradle modules.
+
+---
+
+# TESTING AND IMPLEMENTATION
+
+## 91. Automated testing
+
+Implement tests for:
+
+- Goal creation
+- Goal hierarchy
+- Parent-child cycle prevention
+- Numeric goal calculations
+- Reduction goal calculations
+- Weighted milestone calculations
+- Goal progress updates
+- Goal rescheduling
+- Recurring goal generation
+- Monthly recurrence
+- Yearly recurrence
+- Leap years
+- Timezone changes
+- Device reboot reminder restoration
+- Duplicate notification prevention
+- Habit completion
+- Habit streak calculations
+- Financial contribution totals
+- Manifestation session tracking
+- Affirmation playback
+- Voice recording permissions
+- Vision board persistence
+- Wallpaper export
+- Journal privacy
+- Life balance calculations
+- Reading and business integration
+- Backup encryption
+- Backup restoration
+- Database migrations
+- Permission revocation
+
+Use synthetic data.
+
+Never use real confidential user information in automated tests.
+
+---
+
+## 92. Performance requirements
+
+Optimize for mid-range Android devices.
+
+Implement:
+
+- Fast application startup
+- Lazy screen initialization
+- Efficient database queries
+- Image thumbnail caching
+- Bounded image decoding
+- Efficient vision-board rendering
+- Background backup processing
+- Incremental analytics
+- Cancellation support
+- Memory-aware animations
+
+Avoid running continuous background services unnecessarily.
+
+Measure application performance before claiming optimization.
+
+---
+
+## 93. Implementation roadmap
+
+### Phase 0 – Architecture
+
+- Dependency compatibility review
+- Apex Core SDK assessment
+- Database design
+- Goal hierarchy design
+- Recurrence architecture
+- Notification strategy
+- UI design system
+- Security threat model
+
+### Phase 1 – Core goal management
+
+- Onboarding
+- Dashboard
+- Life categories
+- Yearly goals
+- Quarterly goals
+- Monthly goals
+- Weekly goals
+- Daily goals
+- Goal hierarchy
+- Milestones
+- Progress tracking
+- Basic reminders
+
+### Phase 2 – Manifestation studio
+
+- Morning manifestation
+- Evening manifestation
+- Daily affirmations
+- Affirmation library
+- Manifestation writing
+- Gratitude
+- Visualization sessions
+- Text-to-speech
+
+### Phase 3 – Vision board studio
+
+- Vision board gallery
+- Image import
+- Canvas editor
+- Goal-linked vision cards
+- Slideshow
+- Wallpaper export
+
+### Phase 4 – Habits and routines
+
+- Habit creation
+- Recurrence
+- Habit completion
+- Habit analytics
+- Morning routines
+- Evening routines
+- Focus timer
+
+### Phase 5 – Journal and reflection
+
+- Personal journal
+- Gratitude journal
+- Future-self journal
+- Future-self letters
+- Daily review
+- Weekly review
+- Monthly review
+- Annual review
+
+### Phase 6 – Specialized goals
+
+- Financial goals
+- Savings
+- Debt repayment
+- Income goals
+- Career goals
+- Skill goals
+- Business goals
+- Reading goals
+
+### Phase 7 – Analytics and advanced planning
+
+- Progress analytics
+- Goal timeline
+- Life balance wheel
+- Bucket list
+- Achievements
+- Victory journal
+- Dashboard customization
+- Widgets
+
+### Phase 8 – Apex ecosystem
+
+- Apex Core SDK
+- Apex Planner
+- Apex Finance
+- Apex Business Studio
+- Apex AI Assistant
+- Apex Automate
+- Apex Reader
+- Apex Backup
+- Apex Launcher
+
+### Phase 9 – Production hardening
+
+- Encrypted backups
+- Restore verification
+- Reminder reliability tests
+- Physical-device testing
+- Accessibility
+- Security review
+- Performance optimization
+- Documentation
+- APK and AAB build configuration
+
+Build and test after every phase.
+
+---
+
+## 94. Mandatory development rules
+
+1. Build a genuine native Android application.
+2. Use Kotlin and Jetpack Compose.
+3. Support offline operation.
+4. Do not require a cloud account.
+5. Do not require paid AI providers.
+6. Implement daily, weekly, monthly and yearly goals.
+7. Implement flexible goal hierarchies.
+8. Implement real milestone tracking.
+9. Implement genuine progress calculations.
+10. Implement reliable reminder scheduling within Android restrictions.
+11. Implement daily manifestation routines.
+12. Implement personalized affirmations.
+13. Implement actual vision board editing.
+14. Implement working journal storage.
+15. Implement recurring habits.
+16. Protect private information.
+17. Use deterministic financial calculations.
+18. Do not fabricate achievements.
+19. Do not guarantee manifestation outcomes.
+20. Connect aspirations to practical actions.
+21. Avoid guilt-based reminders.
+22. Allow pausing and rescheduling goals.
+23. Preserve historical progress.
+24. Prevent duplicate reminders.
+25. Prevent duplicate recurring occurrences.
+26. Provide encrypted backups.
+27. Verify database migrations.
+28. Do not create simulated AI functionality.
+29. Do not release placeholder screens.
+30. Report verified and unverified functionality separately.
+
+---
+
+## 95. Expected deliverables
+
+Generate:
+
+- Complete Android Studio project
+- Kotlin source code
+- Jetpack Compose UI
+- Gradle configuration
+- AndroidManifest configuration
+- Room database
+- Database migrations
+- Goal hierarchy engine
+- Goal progress engine
+- Milestone management
+- Daily goal manager
+- Weekly planner
+- Monthly goal manager
+- Yearly goal manager
+- Financial goal tracker
+- Career goal tracker
+- Habit tracker
+- Manifestation studio
+- Morning routine
+- Evening routine
+- Affirmation library
+- Affirmation audio player
+- Vision board editor
+- Vision slideshow
+- Wallpaper generator
+- Personal journal
+- Gratitude journal
+- Future-self journal
+- Future-self letters
+- Goal reminder engine
+- Notification actions
+- Life balance wheel
+- Bucket list
+- Personal analytics
+- Reading and business integrations
+- Home-screen widgets
+- Theme system
+- Encrypted backup
+- Restoration system
+- Automated tests
+- GitHub Actions workflows
+- README
+- Architecture documentation
+- Database documentation
+- Reminder implementation documentation
+- Security documentation
+- APK build instructions
+- AAB build instructions
+
+---
+
+## 96. Required initial planning output
+
+Before implementing application code, generate:
+
+1. Complete system architecture.
+2. Android dependency compatibility assessment.
+3. Apex Core SDK integration assessment.
+4. Module dependency graph.
+5. Goal hierarchy specification.
+6. Goal progress calculation specification.
+7. Milestone data model.
+8. Recurrence architecture.
+9. Notification scheduling architecture.
+10. Manifestation routine architecture.
+11. Affirmation audio architecture.
+12. Vision board canvas architecture.
+13. Journal privacy architecture.
+14. Financial goal calculation specification.
+15. Room database ER diagram.
+16. Navigation graph.
+17. UI design system.
+18. Android permission matrix.
+19. Security threat model.
+20. Backup and restoration architecture.
+21. Implementation roadmap.
+22. Acceptance criteria for every phase.
+
+After completing the planning:
+
+- Create the actual Android Studio project files.
+- Implement Phase 0 and Phase 1.
+- Run Gradle builds if supported.
+- Run automated tests.
+- Fix compilation errors.
+- Maintain DEVELOPMENT_PROGRESS.md.
+- Maintain KNOWN_LIMITATIONS.md.
+- Maintain DEPENDENCIES.md.
+- Maintain DATABASE_SCHEMA.md.
+- Maintain FEATURE_CHECKLIST.md.
+
+If Gemini AI Studio cannot compile native Android projects in its execution environment, generate the complete Android Studio-compatible source code and provide exact Windows build instructions.
+
+Do not switch to a web application because native Android compilation is unavailable.
+
+Do not claim an APK was generated unless the build actually succeeded.
+
+Continue phase by phase until the application is complete.
+
+The final result must become a beautiful, reliable, offline-first personal life management and manifestation application that helps users visualize their ambitions, define meaningful goals, take consistent practical actions and track their progress over time.
